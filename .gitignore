@@ -1,0 +1,4 @@
+node_modules/
+omnibus/
+*.log
+.DS_Store
