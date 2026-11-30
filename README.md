@@ -1,3 +1,9 @@
+> [!NOTE]
+> **Archived.** OMNIBUS now ships with the engine at
+> [logic-motion/examples/omnibus](https://github.com/logicfracture01/logic-motion/blob/main/examples/omnibus.mjs),
+> with the reference render in `docs/omnibus/`. This repository is kept as a
+> standalone snapshot that vendors logic-motion.
+
 # OMNIBUS
 
 **Ten seconds. Every feature.**
