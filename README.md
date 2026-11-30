@@ -54,9 +54,10 @@ shards, motion-blurred type and a final card.
 Requirements: Node.js ≥ 18, `ffmpeg`, `rsvg-convert` (librsvg), and a couple
 of fonts (`DejaVu Sans` for body copy).
 
-```bash
-npm install
+logic-motion is vendored in `vendor/logic-motion/`, so there is nothing to
+install:
 
+```bash
 node omnibus.mjs            # synthesize assets + render 3 stills
 node omnibus.mjs --video    # also render media/omnibus.mp4 (300 frames)
 node omnibus.mjs --fast     # 640 × 360 draft
@@ -67,13 +68,14 @@ locally with `ffmpeg` and `rsvg-convert`, so the repo contains no binary
 source media. Build output lands in `omnibus/` and is git-ignored. The
 `media/` directory holds the reference render only.
 
-The demo pins logic-motion to the commit it was built against in
-`package.json`.
+`vendor/logic-motion/` is a snapshot of logic-motion v0.2.1
+(commit `db36e6f`); see `vendor/logic-motion/VENDOR.md` for how to update it.
 
 ## Project layout
 
 ```
 omnibus.mjs               the entire project, one readable script
+vendor/logic-motion/      snapshot of the engine (no install needed)
 media/                    reference stills and the final MP4
 .github/workflows/ci.yml  renders the stills on every push
 ```

@@ -27,9 +27,9 @@ import {
   makeLayer,
   setExpression,
   setKeyframe,
-} from "logic-motion/src/project.js";
-import { renderStill, renderVideo } from "logic-motion/src/render.js";
-import { FFMPEG, RSVG, missingTools } from "logic-motion/src/ffmpeg.js";
+} from "./vendor/logic-motion/src/project.js";
+import { renderStill, renderVideo } from "./vendor/logic-motion/src/render.js";
+import { FFMPEG, RSVG, missingTools } from "./vendor/logic-motion/src/ffmpeg.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const args = new Set(process.argv.slice(2));

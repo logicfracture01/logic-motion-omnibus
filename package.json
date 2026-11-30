@@ -2,7 +2,7 @@
   "name": "logic-motion-omnibus",
   "version": "1.0.0",
   "private": true,
-  "description": "OMNIBUS — a 10-second, everything-at-once motion graphics demo rendered with logic-motion.",
+  "description": "OMNIBUS \u2014 a 10-second, everything-at-once motion graphics demo rendered with logic-motion.",
   "type": "module",
   "scripts": {
     "demo": "node omnibus.mjs",
@@ -11,9 +11,6 @@
   },
   "engines": {
     "node": ">=18"
-  },
-  "dependencies": {
-    "logic-motion": "github:logicfracture01/logic-motion#db36e6f"
   },
   "license": "MIT"
 }
