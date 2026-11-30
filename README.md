@@ -69,7 +69,7 @@ source media. Build output lands in `omnibus/` and is git-ignored. The
 `media/` directory holds the reference render only.
 
 `vendor/logic-motion/` is a snapshot of logic-motion v0.2.1
-(commit `db36e6f`); see `vendor/logic-motion/VENDOR.md` for how to update it.
+(commit `b28d447`); see `vendor/logic-motion/VENDOR.md` for how to update it.
 
 ## Project layout
 
